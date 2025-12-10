@@ -1,0 +1,321 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>SkillEdge Plus Academy — A4 Poster</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+  :root{
+    --accent1:#00e6ff;
+    --accent2:#0066ff;
+    --bg:#071124;
+  }
+
+  html,body{
+    margin:0;
+    padding:0;
+    font-family:Poppins,Arial;
+    background:var(--bg);
+    color:white;
+  }
+
+  @page { size: A4 portrait; margin: 0; }
+
+  .sheet{
+    width:210mm;
+    height:297mm;
+    padding:18mm;
+    display:flex;
+    justify-content:center;
+    align-items:flex-start;
+    background:linear-gradient(180deg,#071124,#02060b);
+    box-sizing:border-box;
+  }
+
+  .poster{
+    width:100%;
+    max-width:174mm;
+    border-radius:12px;
+    padding:18px;
+
+    /* NEW GLASSMORPHISM COLOR */
+    background:linear-gradient(
+      180deg,
+      rgba(0, 255, 255, 0.15),   /* cyan tint */
+      rgba(0, 180, 150, 0.12),   /* sea green tint */
+      rgba(255, 255, 255, 0.08)  /* soft white glow */
+    );
+
+    border:1px solid rgba(0,230,255,0.12);
+    backdrop-filter:blur(12px);
+    box-shadow:0 20px 60px rgba(0,0,0,0.6);
+}
+
+.panel{
+    background:linear-gradient(
+      180deg,
+      rgba(0, 255, 255, 0.12),  /* cyan */
+      rgba(0, 200, 170, 0.10),  /* sea green */
+      rgba(255, 255, 255, 0.06) /* white glass */
+    );
+
+    padding:14px;
+    border-radius:10px;
+    border:1px solid rgba(0,230,255,0.12);
+    color:#dff8ff;
+}
+
+  header{
+    text-align:center;
+  }
+
+  .logo{
+    width:120px;
+    margin-bottom:8px;
+    filter: drop-shadow(0 0 8px cyan);
+  }
+
+  .title{
+    font-size:34px;
+    font-weight:700;
+    background:linear-gradient(90deg,var(--accent1),var(--accent2));
+    -webkit-background-clip:text;
+    color:transparent;
+  }
+
+  /* WORKSHOP NAME EMPHASIZED */
+  .workshop-title{
+    font-size:26px;
+    margin-top:12px;
+    font-weight:700;
+    text-align:center;
+    color:#bfeaff;
+  }
+
+  .tagline{
+    font-size:18px;
+    margin-top:6px;
+    opacity:0.85;
+  }
+
+  .hero{
+    display:flex;
+    gap:20px;
+    margin-top:20px;
+    align-items:flex-start;
+  }
+
+  .left{flex:2}
+  .right{
+    flex:1;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    gap:12px;
+  }
+
+  
+  .panel h3{
+    color:var(--accent1);
+    margin:0 0 8px 0;
+  }
+
+  .panel ul{
+    margin:0;
+    padding-left:18px;
+  }
+
+  .panel li{
+    margin:8px 0;
+    font-size:16px;
+  }
+
+  .qr{
+    width:170px;
+    height:170px;
+    border-radius:10px;
+
+    /* NEW GLASS COLOR */
+    background:linear-gradient(
+      180deg,
+      rgba(0,255,255,0.18),
+      rgba(0,200,160,0.14),
+      rgba(255,255,255,0.10)
+    );
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+}
+
+  .qr img{
+    width:85%;
+    height:85%;
+    object-fit:contain;
+    border-radius:6px;
+  }
+
+  .register{
+    display:inline-block;
+    padding:12px 22px;
+    border-radius:8px;
+    background:linear-gradient(90deg,var(--accent1),var(--accent2));
+    color:#00131a;
+    font-weight:700;
+    text-decoration:none;
+    text-align: center;
+    margin-top:15px;
+  }
+  
+  
+  /* HORIZONTAL FOOTER WITH NICE SIMPLE ICONS */
+  footer{
+    width= 100%;
+    margin-top:15px;
+    padding-top: 10px;
+    color:#bfeaff;
+    font-size:13px;
+    text-align:center;
+    border-top: 1px solid rgba(255,255,255,0.15);
+  }
+  
+  .enroll-notice {
+  text-align: center;
+  padding-top: 15px;
+  color: #00e6ff;
+  font-size: 18px;
+  font-weight: 600;
+  margin: 2px 0 8px 0;
+}
+
+  .enroll-notice2 {
+  text-align: center;
+  color: #00e6ff;
+  font-size: 16px;
+  font-weight: 600;
+  margin: 2px 0 8px 0;
+}
+  
+  
+  .footer-row{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:20px;
+    margin-bottom:10px;
+  }
+
+  .footer-item{
+    display:flex;
+    align-items:center;
+    font-size:13px;
+  }
+
+  .footer-icon{
+    margin-right:6px;
+    font-size:14px;
+  }
+
+  @media print{
+    .poster{box-shadow:none;}
+  }
+</style>
+</head>
+
+<body>
+
+<div class="sheet">
+  <article class="poster">
+
+    <header>
+      <img class="logo" src="logo.png" alt="logo">
+      <div class="title">SkillEdge Plus Academy</div>
+      
+      <div class="tagline">
+        <i>"Shaping the Tech Talent of Tomorrow"</i>
+      </div>
+
+      <!-- UPDATED: Workshop name emphasized -->
+      <div class="workshop-title">
+        Python From Scratch — Express Hands-On Workshop
+      </div>
+
+      
+    </header>
+
+
+    <div class="hero">
+      <div class="left">
+        <section class="panel">
+          <h3>🚀 What you'll Learn</h3>
+          <ul>
+            <li>Python Basics (From Zero)</li>
+            <li>Live Hands-on Coding</li>
+            <li>Mini Project & Certification</li>
+            <li>Perfect for Students & Beginners</li>
+          </ul>
+        </section>
+
+        <section class="panel" style="margin-top:12px">
+          <h3>🤔 Why to join?</h3>
+          <ul>
+            <li>Beginner friendly</li>
+            <li>Small batch, focused learning</li>
+            <li>Career-oriented curriculum</li>
+          </ul>
+        </section>
+        
+        <div class="enroll-notice">
+    🔥 Enroll Now – Limited Seats Available 🔥   
+</div>
+      </div>
+      
+      
+      <aside class="right">
+        <div class="panel" style="text-align:center">
+          <h3>Details</h3>
+          <p style="margin:6px 0"><strong>📆:</strong>  26-12-2025</p>
+          <p style="margin:6px 0"><strong>Duration:</strong> 2 Hours</p>
+          <p style="margin:6px 0"><strong>Fees:</strong> ₹99/- (only)</p>
+        </div>
+
+        <div class="qr"><img src="registration.png" alt="qr"></div>
+        <div class="enroll-notice2">
+  Scan QR Code to register
+</div>
+        </aside>
+    </div>
+    
+    
+   
+
+
+    <!-- UPDATED FOOTER WITH HORIZONTAL CONTACT INFO -->
+    <footer>
+      <div class="footer-row">
+        <div class="footer-item">
+          <span class="footer-icon">☎️</span> 7355694223
+        </div>
+
+        <div class="footer-item">
+          <span class="footer-icon">📧</span> skilledgeplusacademy@gmail.com
+        </div>
+
+        <div class="footer-item">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/a/a5/Instagram_icon.png" alt="Instagram" width="17">
+          <span class="footer-icon"></span> @skilledge_plus_academy
+        </div>
+
+        <div class="footer-item">
+          <span class="footer-icon">🌐</span> www.skilledgeplusacademy.com
+        </div>
+      </div>
+    </footer>
+
+  </article>
+</div>
+
+</body>
+</html>
